@@ -1,0 +1,83 @@
+<!-- Brain html:5 -->
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="styles.css">
+    <title>AstroBaby</title>
+
+    <!-- Google Fonts links -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Ballet:opsz@16..72&family=Mea+Culpa&display=swap"
+          rel="stylesheet">
+
+</head>
+
+<!-- body start -->
+<body>
+
+<!-- header -->
+<header class="topbar">
+    <h1 class="h1">AstroBaby</h1>
+
+    <!-- header punkter -->
+    <nav>
+        <ul class="header-items">
+            <li><a href="index.html" class="active">Create Babyname</a></li>
+            <li><a href="about.html" >About this website</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section class="formula">
+
+<!-- Create babyname -->
+
+<h2>Create babyname based on astrology</h2>
+<br>
+
+<!-- Fødselsdato -->
+<div>
+    <label for="bdate">Birth Date</label>
+    <br>
+    <br>
+    <input type="date" id="bdate" name="bdate"  required>
+</div>
+<br>
+
+
+<!-- Fødselssted -->
+<div>
+    <label for="bplace">Birth Place</label>
+    <br>
+    <br>
+    <input type="text" id="bplace" name="bplace" placeholder="Copenhagen" required>
+</div>
+<br>
+
+
+<!-- Fødselstidspunkt -->
+<div>
+    <label for="btime">Birth Time</label>
+    <br>
+    <br>
+    <input type="time" id="btime" name="btime"  required>
+</div>
+<br>
+
+<div >
+    <button id="submitbutton">Submit</button>
+</div>
+<br>
+
+    <div id="result"></div>
+
+</section>
+<!-- link til javascript -->
+<script src="index.js"></script>
+
+<!-- body slut -->
+</body>
+</html>

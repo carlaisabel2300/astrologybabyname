@@ -1,0 +1,116 @@
+body {
+    background-color: antiquewhite;
+}
+
+.topbar {
+    background: whitesmoke;
+    padding-bottom: 20px;
+
+}
+    h1 {
+        display: flex;
+        justify-content: center;
+        text-decoration: none;
+        color: lightskyblue;
+        font-family: "ballet", cursive;
+        font-size: 50px;
+        font-weight: lighter;
+        margin: 0;
+        cursor: pointer;
+        padding: 0;
+    }
+
+
+
+.header-items {
+    display: flex;
+    justify-content: space-evenly;
+    flex-direction: row;
+    list-style: none;
+    font-family: "Snell Roundhand", cursive;
+    font-size: 30px;
+}
+
+/* Standard nav-styling */
+nav ul li a {
+    color: black;
+    text-decoration: none;
+}
+
+/* Hover-effekt */
+nav ul li a:hover {
+    font-weight: bold;
+    transform: scale(1.05);
+}
+
+/* Aktivt link */
+nav ul li a.active {
+    font-weight: bold;
+}
+
+h2 {
+
+font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+font-style: italic;
+font-size: 30px;
+color: cornflowerblue;
+font-weight: bold;
+}
+
+.formula {
+
+    font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+    font-style: italic;
+    font-size: 15px;
+    color: skyblue;
+    margin: 2cm;
+
+}
+
+#result {
+    font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+    font-style: italic;
+    font-size: 15px;
+    color: cornflowerblue;
+    margin: 2cm;
+
+}
+
+#result h2 {
+    font-family: "ballet", cursive;
+    font-size: 45px;
+}
+
+#result h3 {
+    font-family: "Snell Roundhand", cursive;
+    font-size: 30px;
+}
+
+#result h5 {
+    font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+    font-style: italic;
+    font-size: 30px;
+    color: cornflowerblue;
+    margin: 2cm;
+}
+
+
+
+.about {
+
+    font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+    font-style: italic;
+    font-size: 15px;
+    color: black;
+    margin: 2cm;
+
+}
+.about h3 {
+
+    font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+    font-style: italic;
+    font-size: 15px;
+    color: skyblue;
+    margin: 2cm;
+
+}

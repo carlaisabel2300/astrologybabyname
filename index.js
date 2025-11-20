@@ -3,7 +3,7 @@ function mistralChat(prompt) {
     return fetch("https://api.mistral.ai/v1/chat/completions", {
         method: "POST",
         headers: {
-            "Authorization": "Bearer ",
+            "Authorization": "Bearer yhfASdBDzbZ677CY3xXMrMGHIvjKIJoa",
             "Content-Type": "application/json"
         },
         body: JSON.stringify({
